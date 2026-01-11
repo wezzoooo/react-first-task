@@ -1,0 +1,124 @@
+:root {
+  --main-color: #1abc9c;
+  --second-color: #2c3e50;
+}
+
+.main-color {
+  background-color: var(--main-color);
+}
+
+.second-color {
+  color: var(--second-color);
+}
+
+.bg-second-color {
+  background-color: var(--second-color);
+}
+
+
+.navbar,
+.footer {
+  background-color: var(--second-color);
+}
+
+.nav-link {
+  width: fit-content;
+
+}
+
+.home,
+.about {
+  background-color: var(--main-color);
+  margin-top: 92px;
+  min-height: calc(-112px + 100vh);
+}
+
+.portfolio,
+.contact {
+  margin-top: 92px;
+  min-height: calc(-112px + 100vh);
+}
+
+
+img {
+  width: 250px;
+}
+
+.line {
+  height: 4px;
+  width: 80px;
+}
+
+.star::after,
+.star::before {
+  content: "";
+  flex: 1;
+  height: 4px;
+  background-color: white;
+
+
+}
+
+.star::after {
+  margin-left: 20px;
+  margin-right: 70px;
+}
+
+.star::before {
+  margin-left: 70px;
+  margin-right: 20px;
+}
+
+
+.icon {
+  border: 1px white solid;
+  border-radius: 50%;
+  -webkit-border-radius: 50%;
+  padding: 10px;
+  box-sizing: unset;
+}
+
+.tail {
+  background-color: #1A252F;
+
+}
+
+.nav-item .active {
+  background-color: var(--main-color);
+  border-radius: .5rem;
+}
+
+
+.layer {
+  background-color: var(--main-color);
+  opacity: 0;
+  cursor: pointer;
+  transition: .6s ease;
+}
+
+.img:hover .layer{
+ opacity: .9;
+}
+
+.img-box{
+  width: 50%;
+  
+}
+
+.form-label {
+  color: var(--main-color);
+  top: 40px;
+  transition: 0.6s ease;
+
+}
+
+.label-top {
+  top: 5px;
+}
+
+@media screen and (max-width: 768px) {
+    .my-form{
+        width: 100% !important;
+    }
+
+  }
